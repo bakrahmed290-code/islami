@@ -21,7 +21,7 @@ class TitleOfQuran extends StatelessWidget {
         padding: EdgeInsets.all(6),
         child: Text(
           title,
-          style: TextStyle(fontSize: 25, fontWeight: FontWeight.w400),
+          style: TextStyle(fontSize: 20, fontWeight: FontWeight.w400),
         ),
       ),
     );

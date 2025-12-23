@@ -30,12 +30,11 @@ class _QuranDetailsState extends State<QuranDetails> {
         appBar: AppBar(title: Text('إسلامي')),
         body: Card(
           margin: EdgeInsets.symmetric(horizontal: 20, vertical: 20),
-
           child: Column(
             children: [
               Text(
                 'سورة ${args.title}',
-                style: TextStyle(fontWeight: FontWeight.w500, fontSize: 25),
+                style: TextStyle(fontWeight: FontWeight.w600, fontSize: 25),
               ),
               Divider(),
               verses.isEmpty
@@ -43,14 +42,17 @@ class _QuranDetailsState extends State<QuranDetails> {
                   : Expanded(
                       child: ListView.builder(
                         itemBuilder: (context, index) {
-                          return Text(
-                            verses[0],
-                            textDirection: TextDirection.rtl,
-                            style: TextStyle(
-                              fontSize: 20,
-                              fontWeight: FontWeight.w400,
+                          return Padding(
+                            padding: const EdgeInsets.all(8.0),
+                            child: Text(
+                              verses[0],
+                              textDirection: TextDirection.rtl,
+                              style: TextStyle(
+                                fontSize: 20,
+                                fontWeight: FontWeight.w400,
+                              ),
+                              textAlign: TextAlign.justify,
                             ),
-                            textAlign: TextAlign.center,
                           );
                         },
                         itemCount: verses.length,

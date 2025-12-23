@@ -18,7 +18,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         cardTheme: CardThemeData(
           elevation: 0,
-          color:  Colors.white.withOpacity(0.3),
+          color: Colors.white.withOpacity(0.3),
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadiusGeometry.circular(18),
           ),
